@@ -1,0 +1,2 @@
+team test=team fortress 2
+
